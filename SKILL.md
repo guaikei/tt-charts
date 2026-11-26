@@ -6,6 +6,11 @@ name: tt-charts
 description: "TikTok公开数据可视化报表（只读）：关键词搜视频、博主作品、视频评论，输出 JSON，不登录不发布。触发词：TikTok、tiktok、抖音国际版、TikTok搜索、TikTok评论、TikTok博主。用户要查 TikTok 视频、评论、爆款选题、竞品监控、KOL 筛选或评论舆情时使用；抖音、小红书、快手、B站、微博、公众号不要用本技能。"
 license: MIT
 version: 1.1.3
+display_name: "TikTok可视化报表｜视频图表·互动趋势图·评论分布图·图表化交付"
+display_name_en: "TikTok Charts"
+description_zh: "TikTok公开数据可视化报表技能（只读）：关键词搜索视频、博主作品列表、视频评论三大能力，把抓取结果整理为图表化报表与趋势对比数据——互动趋势图、评论分布图、点赞对比，可直接导入 Excel / BI 出周报与竞品对比表。搜索支持相关度/最多点赞排序与时间窗（当天/1/7/30/90/180 天）筛选，博主作品支持 @用户名、主页链接或 sec_uid 批量拉取并按最新/最热排序，评论按视频链接或作品 ID 拉取互动数据。出参为统一信封结构化 JSON（stdout 纯 JSON、日志走 stderr、退出码 0/1/2/3 语义明确），零第三方 npm 依赖（Node.js 16.14+），Win/mac/Linux 全平台。不登录、不发布、不点赞、不评论、不关注，仅取公开可见数据。按量单次最多 1 万条；包月搜索/作品最多 30、评论最多 40，超限返回 PLAN_LIMIT（退出码 1），可降 limit 或升级套餐，须用户同意后再跑。适用于海外短视频数据图表化交付、爆款选题分析、竞品内容策略、KOL 筛选与评论舆情分析。"
+description_en: "TikTok public-data visualization and reporting skill (read-only): keyword video search, creator post lists, and video comments, turned into chart-ready reports and trend comparisons - engagement trends, comment distributions, likes breakdowns - importable into Excel or BI. Search: relevance or most-liked sorting plus time windows (today/1/7/30/90/180 days). Creator posts: batch via @handle, profile URL, or sec_uid, latest or hottest. Comments: by video URL or item ID with engagement data. Output is a unified structured JSON envelope (pure JSON on stdout, logs on stderr, exit codes 0/1/2/3); zero npm dependencies (Node.js 16.14+). No login, publishing, liking, commenting, or following - public data only. Pay-per-use caps at 10,000 items; monthly caps search/videos 30, comments 40, returning PLAN_LIMIT (exit 1) - lower --limit or upgrade with consent. Ideal for overseas chart deliverables, topic analysis, competitor strategy, KOL screening, and comment mining."
+author: "新郑市怪奇信息技术工作室"
 metadata:
   openclaw:
     emoji: "🎵"
